@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tech Portfolio</title>
+    <!-- Google Fonts: Lexend -->
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Hero Section -->
+            <section id="hero" class="section hero-section">
+                <canvas id="spline-hero-bg" class="hero-bg"></canvas>
+                <!-- Optional overlay to darken the background slightly to ensure text readability -->
+                <div class="hero-bg-overlay"></div>
+                <div class="container hero-container">
+                    <div class="hero-text">
+                        <h1 class="hero-headline">
+                            <span class="static-text">Hi, I'm a</span><br>
+                            <span id="typing-text" class="accent-text"></span><span class="cursor">|</span>
+                        </h1>
+                        <p class="hero-subtext">Crafting immersive digital experiences through elegant design and robust engineering.</p>
+                        <a href="#portfolio" class="btn btn-primary glow-effect">View My Work</a>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="image-wrapper glass-panel">
+                            <img src="assets/hero_new.png" alt="Profile" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="mouse-icon"></div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section about-section">
+                <div class="container">
+                    <h2 class="section-title reveal-text">About Me</h2>
+                    <div class="about-content grid-2">
+                        <div class="about-text glass-card reveal-up">
+                            <p>I am a passionate software engineer and designer dedicated to building high-end, responsive web applications. With a strong foundation in modern web technologies, I bridge the gap between design and interactive development.</p>
+                            <p>My approach is rooted in minimalism, performance, and user-centric architecture, ensuring every project is both beautiful and highly functional.</p>
+                        </div>
+                        <div class="about-stats reveal-up">
+                            <div class="stat-item glass-card">
+                                <h3>5+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat-item glass-card">
+                                <h3>50+</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio Section -->
+            <section id="portfolio" class="section portfolio-section">
+                <div class="container">
+                    <h2 class="section-title reveal-text">Selected Work</h2>
+                    <div class="portfolio-grid">
+                        <div class="portfolio-card glass-card reveal-up">
+                            <div class="card-image">
+                                <img src="assets/portfolio.png" alt="Project 1">
+                            </div>
+                            <div class="card-content">
+                                <h3>Fintech Dashboard</h3>
+                                <p>A high-performance banking dashboard with real-time data visualization and secure architecture.</p>
+                                <span class="tag">Next.js</span> <span class="tag">GSAP</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-card glass-card reveal-up" style="transition-delay: 0.1s;">
+                            <div class="card-image">
+                                <img src="assets/portfolio.png" alt="Project 2">
+                            </div>
+                            <div class="card-content">
+                                <h3>E-Commerce Platform</h3>
+                                <p>Modern storefront with seamless animations, high concurrency support, and premium design.</p>
+                                <span class="tag">React</span> <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-card glass-card reveal-up" style="transition-delay: 0.2s;">
+                            <div class="card-image">
+                                <img src="assets/portfolio.png" alt="Project 3">
+                            </div>
+                            <div class="card-content">
+                                <h3>Creative Agency Site</h3>
+                                <p>Award-winning portfolio site featuring WebGL elements, smooth scrolling, and custom cursors.</p>
+                                <span class="tag">Three.js</span> <span class="tag">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Timeline -->
+            <section id="experience" class="section timeline-section">
+                <div class="container">
+                    <h2 class="section-title reveal-text">Experience</h2>
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        
+                        <div class="timeline-item reveal-slide-right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Senior Frontend Developer</h3>
+                                <h4>Tech Innovators Inc.</h4>
+                                <span class="timeline-date">2022 - Present</span>
+                                <p>Leading the front-end architecture, mentoring junior developers, and implementing high-performance UI solutions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item reveal-slide-left">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>UI/UX Engineer</h3>
+                                <h4>Creative Solutions Ltd.</h4>
+                                <span class="timeline-date">2019 - 2022</span>
+                                <p>Designed and built engaging user interfaces, bridging the gap between the design team and engineering.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item reveal-slide-right">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card">
+                                <h3>Web Developer</h3>
+                                <h4>StartUp Hub</h4>
+                                <span class="timeline-date">2017 - 2019</span>
+                                <p>Full-stack development utilizing Node.js and React to launch rapid prototype applications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section id="testimonials" class="section testimonials-section">
+                <div class="container">
+                    <h2 class="section-title reveal-text">What People Say</h2>
+                    <div class="circular-testimonials">
+                        <div class="ct-images-container reveal-up">
+                            <img src="https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?q=80&w=600&auto=format&fit=crop" class="ct-image" alt="Tamar Mendelson">
+                            <img src="https://images.unsplash.com/photo-1628749528992-f5702133b686?q=80&w=600&auto=format&fit=crop" class="ct-image" alt="Joe Charlescraft">
+                            <img src="https://images.unsplash.com/photo-1524267213992-b76e8577d046?q=80&w=600&auto=format&fit=crop" class="ct-image" alt="Martina Edelweist">
+                        </div>
+                        <div class="ct-content-container reveal-up" style="transition-delay: 0.2s;">
+                            <div class="ct-slide active-slide">
+                                <h3 class="ct-name">Tamar Mendelson</h3>
+                                <p class="ct-designation">Tech Lead</p>
+                                <p class="ct-quote">"I was deeply impressed by the workflow! The impeccable design and elegant architecture created a memorable experience. I highly recommend working with them!"</p>
+                            </div>
+                            <div class="ct-slide">
+                                <h3 class="ct-name">Joe Charlescraft</h3>
+                                <p class="ct-designation">Product Manager</p>
+                                <p class="ct-quote">"This platform exceeded all expectations! The user experience is universally inviting, and the robust engineering truly goes above and beyond."</p>
+                            </div>
+                            <div class="ct-slide">
+                                <h3 class="ct-name">Martina Edelweist</h3>
+                                <p class="ct-designation">Creative Director</p>
+                                <p class="ct-quote">"The 3D interactions are a hidden gem! An unbelievable attention to detail and smooth performance across all devices. Truly a cinematic experience."</p>
+                            </div>
+                            <div class="ct-controls">
+                                <button class="ct-btn ct-prev" aria-label="Previous">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                                </button>
+                                <button class="ct-btn ct-next" aria-label="Next">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section contact-section">
+                <div class="container">
+                    <div class="contact-wrapper glass-panel reveal-up">
+                        <h2 class="section-title">Let's Connect</h2>
+                        <p class="contact-subtext">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+                        <div data-fs-success class="form-message success-message">Thanks for reaching out! I'll get back to you soon.</div>
+                        <div data-fs-error class="form-message error-message">Oops! There was a problem submitting your form.</div>
+                        <form id="contact-form" class="contact-form">
+                            <div class="input-group">
+                                <div class="input-wrapper">
+                                    <input type="text" id="name" name="name" placeholder="Name" required data-fs-field>
+                                    <span data-fs-error="name" class="field-error"></span>
+                                </div>
+                                <div class="input-wrapper">
+                                    <input type="email" id="email" name="email" placeholder="Email" required data-fs-field>
+                                    <span data-fs-error="email" class="field-error"></span>
+                                </div>
+                            </div>
+                            <div class="input-wrapper">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required data-fs-field></textarea>
+                                <span data-fs-error="message" class="field-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary glow-effect w-full" data-fs-submit-btn>Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="container">
+                    <div class="footer-grid reveal-up">
+                        <div class="footer-brand">
+                            <h3><span class="accent-text">Portfolio</span>.</h3>
+                            <p>Crafting immersive digital experiences through elegant design and robust engineering.</p>
+                            <div class="social-links">
+                                <a href="#" class="social-icon" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="LinkedIn">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Twitter">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer-links">
+                            <h4>Navigation</h4>
+                            <ul>
+                                <li><a href="#hero">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#portfolio">Work</a></li>
+                                <li><a href="#experience">Experience</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-links">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="#">Web Development</a></li>
+                                <li><a href="#">UI/UX Design</a></li>
+                                <li><a href="#">3D Interactions</a></li>
+                                <li><a href="#">Performance Optimization</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-bottom reveal-up" style="transition-delay: 0.2s;">
+                        <p>&copy; 2026 Premium Tech Portfolio. All rights reserved.</p>
+                        <div class="footer-legal">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- GSAP and Plugins from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Spline 3D Helper (Module) -->
+    <script type="module">
+        import { Application } from 'https://esm.sh/@splinetool/runtime';
+        
+        // Expose a global helper function to easily add Spline components
+        window.loadSplineComponent = async function(canvasId, sceneUrl) {
+            const canvas = document.getElementById(canvasId);
+            if (!canvas) {
+                console.error(`Canvas with ID ${canvasId} not found.`);
+                return null;
+            }
+            const splineApp = new Application(canvas);
+            await splineApp.load(sceneUrl);
+            console.log(`Spline scene loaded successfully in #${canvasId}`);
+            return splineApp;
+        };
+
+        // Initialize our gorgeous new Spline 3D hero background!
+        window.loadSplineComponent('spline-hero-bg', 'https://prod.spline.design/l3uBaz9hfjFDVL9L/scene.splinecode');
+    </script>
+    
+    <!-- Formspree Vanilla JS (Ajax) -->
+    <script>
+        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+        formspree('initForm', { formElement: '#contact-form', formId: 'xgorjpnl' });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    
+    <!-- Local JS -->
+    <script src="main.js"></script>
+</body>
+</html>
